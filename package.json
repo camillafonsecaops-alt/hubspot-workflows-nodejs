@@ -1,0 +1,8 @@
+{
+  "name": "hubspot-workflows-nodejs",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Padrões de código para workflows de HubSpot que não falham em silêncio",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test padroes.test.js" }
+}
