@@ -59,6 +59,12 @@ npm test   # 9 testes, sem acesso à internet
 
 Node.js 20 ou mais novo, sem dependências.
 
+## Limites
+
+- Telefone igual pode ser o número geral de uma empresa. Por isso nome diferente vai para uma pessoa decidir.
+- O mesmo celular com e sem o nono dígito não é reconhecido como igual.
+- Se a API cair depois de gravar parte do lote, a nova tentativa pode repetir registros. Para criar contatos, use a operação de criar ou atualizar por e-mail.
+
 ## Situação
 
 Os padrões e a ação foram testados com respostas simuladas da API. Nenhum deles rodou em portal real neste repositório.
